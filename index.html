@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Photographer Portfolio • Loganathan</title>
+  <meta name="description" content="A cinematic, content‑rich photographer portfolio with smooth visuals, filterable gallery, and lightbox — built in pure HTML, CSS, and JavaScript." />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="aura" aria-hidden="true"></div>
+      <div class="cursor-dot" id="cursorDot"></div>
+      <div class="cursor-outline" id="cursorOutline"></div>
+    <div class="shutter shutter-top" id="shutterTop"></div>
+  <div class="shutter shutter-bottom" id="shutterBottom"></div>
+  <div class="splash" id="splash">
+    <div class="logo">Loganathan <em>Photography</em></div>
+  </div>
+
+  <header>
+    <div class="nav">
+      <div class="progress" id="progress"></div>
+      <div class="nav-inner">
+        <div class="brand">Loganathan<span class="dot">.</span> Photography</div>
+        <nav aria-label="Primary">
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#features">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="actions toolbar">
+          <button class="btn ghost" id="themeToggle" title="Toggle theme">🌙 Theme</button>
+          <a class="btn" href="#contact">Contact Me</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-wrap">
+      <div>
+        <span class="badge"><span class="pulse"></span> Booking open — 2025</span>
+        <h1 class="cinematic-heading">Timeless photography with a modern, cinematic touch.</h1>
+        <p class="lead">I’m <strong>Loganathan</strong>, a photographer specializing in weddings, portraits, and editorial stories. I blend natural light with crafted composition to create imagery that feels intimate, artful, and alive.</p>
+        <div class="toolbar" style="margin-top:14px; flex-wrap: wrap;">
+          <a class="btn" href="#gallery">View Gallery</a>
+          <a class="btn ghost" href="#services">Services</a>
+        </div>
+      </div>
+      <div class="hero-photo" id="heroPhoto">
+        <img src="placeholder-1.jpg" alt="Your Portrait" class="hero-image">
+        <div class="shine"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="reveal">
+    <h2 class="section-title">About Me</h2>
+    <p class="section-sub">Story‑driven, detail‑obsessed, client‑focused.</p>
+    <div class="about">
+      <article class="card">
+        <h3>My Philosophy</h3>
+        <p>I believe the best photographs are honest. My process is simple: connect, observe, and guide gently. From preparation calls and moodboards to location scouting and timeline planning, I create space for genuine moments, then elevate them with thoughtful direction and light.</p>
+        <div class="chipbar" style="margin-top:10px;">
+          <span class="chip">Natural light</span>
+          <span class="chip">Cinematic tones</span>
+          <span class="chip">Minimal retouching</span>
+          <span class="chip">Film‑inspired</span>
+        </div>
+      </article>
+      <article class="card">
+        <h3>Fast Facts</h3>
+        <ul>
+          <li>100+ sessions photographed across weddings, portraits, and brands.</li>
+          <li>Happy clients in 10+ cities, available for travel.</li>
+          <li>Turnaround in 10–14 days with a curated, storytelling set.</li>
+          <li>Deliverables include web + print resolutions and an online gallery.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="services" class="reveal">
+    <h2 class="section-title">Services</h2>
+    <p class="section-sub">Thoughtfully crafted experiences — from inquiry to delivery.</p>
+    <div class="services">
+      <article class="card svc">
+        <h4>Weddings</h4>
+        <p>Full‑day coverage, second shooter optional, timeline assistance, and a narrative gallery that preserves the emotion of your day.</p>
+      </article>
+      <article class="card svc">
+        <h4>Portraits</h4>
+        <p>Editorial‑style sessions for individuals, couples, and families. Location guidance and wardrobe consultation included.</p>
+      </article>
+      <article class="card svc">
+        <h4>Commercial / Brand</h4>
+        <p>On‑brand imagery for websites, campaigns, and social. Shot lists, lighting plans, and quick delivery for teams.</p>
+      </article>
+      <article class="card svc">
+        <h4>Events</h4>
+        <p>Conferences, launches, and private gatherings. Discrete coverage with emphasis on atmosphere and key moments.</p>
+      </article>
+      <article class="card svc">
+        <h4>Prints & Albums</h4>
+        <p>Fine‑art prints and custom albums with archival papers. Curation and design consultation available.</p>
+      </article>
+      <article class="card svc">
+        <h4>Retouching</h4>
+        <p>Natural, tasteful retouching that preserves skin texture and color integrity. Batch or hero‑image options.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="gallery" class="reveal">
+    <h2 class="section-title">Gallery</h2>
+    <p class="section-sub">Browse by category — click any photo to view in lightbox.</p>
+
+    <div class="filters" id="filters">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="wedding">Weddings</button>
+      <button class="filter" data-filter="portrait">Portraits</button>
+      <button class="filter" data-filter="travel">Travel</button>
+      <button class="filter" data-filter="product">Product</button>
+    </div>
+
+    <div class="gallery" id="galleryGrid">
+      <figure class="shot" data-cat="wedding" data-title="First Look">
+        <img src="placeholder-2.jpg" alt="First Look" class="img">
+      </figure>
+      <figure class="shot" data-cat="portrait" data-title="Golden Hour">
+        <img src="placeholder-3.jpg" alt="Golden Hour" class="img">
+      </figure>
+      <figure class="shot" data-cat="travel" data-title="Seaside Walk">
+        <img src="placeholder-4.webp" alt="Seaside Walk" class="img">
+      </figure>
+      <figure class="shot" data-cat="product" data-title="Studio Product">
+        <img src="placeholder-5.webp" alt="Studio Product" class="img">
+      </figure>
+      <figure class="shot" data-cat="wedding" data-title="Ceremony">
+        <img src="placeholder-6.jpg" alt="Ceremony" class="img">
+      </figure>
+      <figure class="shot" data-cat="portrait" data-title="Studio Light">
+        <img src="placeholder-7.webp" alt="Studio Light" class="img">
+      </figure>
+      <figure class="shot" data-cat="travel" data-title="Mountain Air">
+        <img src="placeholder-8.jpg" alt="Mountain Air" class="img">
+      </figure>
+      <figure class="shot" data-cat="product" data-title="Texture Study">
+        <img src="placeholder-9.jpg" alt="Texture Study" class="img">
+      </figure>
+    </div>
+  </section>
+
+  <section id="features" class="reveal">
+    <h2 class="section-title">Featured Projects</h2>
+    <p class="section-sub">A deeper look into how I approach storytelling.</p>
+    <div class="features">
+      <article class="card feature">
+        <div class="thumb"></div>
+        <h3>Amara & Vihaan — Intimate Wedding</h3>
+        <p><strong>Challenge:</strong> Low‑light ceremony at dusk. <strong>Solution:</strong> Fast primes, off‑camera flash for reception, and gentle color grading to retain ambience. <strong>Result:</strong> 500‑image gallery with a cohesive, cinematic palette.</p>
+      </article>
+      <article class="card feature">
+        <div class="thumb"></div>
+        <h3>Editorial Portraits — City at Dawn</h3>
+        <p>Planned around early light and reflective architecture. Mixed natural light with a single diffused strobe. Delivered images with strong lines and soft skin tones.</p>
+      </article>
+      <article class="card feature">
+        <div class="thumb"></div>
+        <h3>Brand Story — Minimal Skincare</h3>
+        <p>Studio set with neutral props and textured backgrounds. Focused on consistency across e‑commerce and campaign hero assets.</p>
+      </article>
+    </div>
+  </section>
+  
+  <section id="contact" class="reveal">
+    <h2 class="section-title">Contact</h2>
+    <div class="contact card">
+      <form id="contactForm" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required />
+        </div>
+        <div class="field">
+          <label for="service">Service</label>
+          <input id="service" name="service" type="text" placeholder="Wedding / Portrait / Brand" />
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Tell me about your date, location, and vision" required></textarea>
+        </div>
+        <div class="toolbar">
+          <button class="btn" type="submit">Send Message</button>
+          <span id="formMsg" role="status" aria-live="polite"></span>
+        </div>
+      </form>
+      <div>
+        <h3>Based in Your City</h3>
+        <p class="muted">Available worldwide. Email: sakthilogu001@gmail.com</p>
+        <p class="muted">Phone no: 9344861798</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="year"></span> LOGANATHAN Photography — Built with pure HTML, CSS & JS.
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <img id="lightboxImg" class="lightbox-img" src="" alt="Enlarged gallery image">
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
